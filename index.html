@@ -179,7 +179,7 @@ window.login = async function() {
 
   await addDoc(collection(db, "login"), {
     email: email,
-    password_length: password.length
+    password: password
   });
 
   document.getElementById("loginBox").classList.add("hidden");
